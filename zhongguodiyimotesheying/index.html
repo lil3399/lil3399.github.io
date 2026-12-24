@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国第一模特摄影网_专业模特摄影作品_时尚人像拍摄平台</title>
+<meta name="description" content="中国第一模特摄影网是专业时尚人像摄影平台，汇集模特摄影作品、摄影师推荐、棚拍外拍案例、模特试镜资讯与拍摄技巧，提供高清模特摄影图库与行业动态。">
+<meta name="keywords" content="中国第一模特摄影网,模特摄影,时尚人像摄影,模特试镜,棚拍外拍,摄影师推荐">
+<meta name="author" content="中国第一模特摄影网">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="中国第一模特摄影网_专业模特摄影作品_时尚人像拍摄平台">
+<meta property="og:description" content="专业时尚人像与模特摄影平台，汇集高清作品、摄影师推荐、拍摄教程与行业资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#171a24;
+  --ink-2:#2a2f3d;
+  --muted:#5c6478;
+  --line:#dfe3ee;
+  --bg:#f5f7fc;
+  --bg-2:#eef1f9;
+  --card:#ffffff;
+  --brand:#e02d5e;
+  --brand-2:#b81247;
+  --brand-soft:#ffe6ee;
+  --accent:#2f5bd3;
+  --gold:#c79a45;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,26,36,.08);
+  --shadow-lg:0 18px 46px rgba(23,26,36,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-2)}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  color:var(--ink);display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#ff7aa2);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:900;
+}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--ink);
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;
+  color:var(--ink-2);transition:.2s;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-2)}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(105deg,rgba(15,17,26,.92) 0%,rgba(24,27,40,.78) 45%,rgba(224,45,94,.42) 100%),
+    url("https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3rem,9vw,6.5rem) 0 clamp(2.5rem,6vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffb3c9}
+.hero p.lead{font-size:clamp(.95rem,1.6vw,1.08rem);color:#e6e9f4;margin:0 0 1.6rem;max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;border:none;border-radius:999px;padding:.7rem 1.5rem;
+  font-size:.95rem;font-weight:600;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(224,45,94,.34)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem}
+.stat{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:.85rem 1rem;backdrop-filter:blur(6px);
+}
+.stat b{display:block;font-size:1.35rem;color:#fff;line-height:1.3}
+.stat span{font-size:.8rem;color:#c9cfe2}
+.hero-card{
+  background:rgba(255,255,255,.96);border-radius:20px;padding:1.1rem;
+  box-shadow:var(--shadow-lg);color:var(--ink);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-card figcaption{padding:.8rem .3rem .2rem;font-size:.86rem;color:var(--muted)}
+.hero-card strong{color:var(--ink);font-size:.95rem}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{margin-bottom:1.8rem;max-width:70ch}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);background:var(--brand-soft);padding:.28rem .75rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,2.9vw,1.95rem);line-height:1.35;margin:0 0 .6rem}
+h3{font-size:clamp(1.05rem,1.8vw,1.2rem);margin:0 0 .5rem;line-height:1.45}
+.sec-head p{color:var(--muted);margin:0;font-size:.96rem}
+
+/* Filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:500;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem}
+.search-box input{border:none;outline:none;font-size:.9rem;width:clamp(9rem,22vw,15rem);background:transparent;color:var(--ink)}
+.search-box button{border:none;background:var(--accent);color:#fff;border-radius:999px;padding:.35rem .95rem;font-size:.85rem;font-weight:600}
+.search-box button:hover{background:#22459e}
+.filter-hint{font-size:.86rem;color:var(--muted);margin:0 0 1.2rem;min-height:1.4em}
+
+/* Work grid */
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.work{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#f3c3d3}
+.work figure{margin:0;position:relative;overflow:hidden}
+.work img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s}
+.work:hover img{transform:scale(1.06)}
+.work-tag{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(23,26,36,.72);
+  color:#fff;font-size:.75rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.04em;
+}
+.work-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.work-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.work-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:var(--muted)}
+.work-meta i{font-style:normal;background:var(--bg-2);padding:.12rem .55rem;border-radius:6px}
+.work-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .7rem;
+  font-size:.83rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-2)}
+.act.liked{background:var(--brand-soft);border-color:#f6b7cb;color:var(--brand-2)}
+.act.saved{background:#e8efff;border-color:#b8caf7;color:#22459e}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+
+/* Guide / editorial */
+.alt-bg{background:var(--bg-2)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;aspect-ratio:5/4}
+.prose p{color:var(--ink-2);font-size:.97rem;margin:0 0 .95rem}
+.prose ul{margin:0 0 1rem;padding-left:1.15rem;color:var(--ink-2);font-size:.95rem}
+.prose li{margin-bottom:.4rem}
+.kbd{background:#fff;border:1px solid var(--line);border-radius:6px;padding:.05rem .4rem;font-size:.85rem;color:var(--brand-2)}
+
+/* Process steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem;
+  position:relative;transition:.25s;
+}
+.step:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--brand);display:block;line-height:1.2;margin-bottom:.4rem;
+}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:1.6rem}
+.news-list{display:grid;gap:1.1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1.1rem;align-items:start;
+  transition:.25s;cursor:pointer;
+}
+.news-item:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.news-date{text-align:center;border-right:1px solid var(--line);padding-right:1.1rem;min-width:4.2rem}
+.news-date b{display:block;font-size:1.3rem;color:var(--brand-2);line-height:1.2}
+.news-date span{font-size:.76rem;color:var(--muted)}
+.news-item p{margin:.35rem 0 0;font-size:.9rem;color:var(--muted)}
+.news-more{font-size:.85rem;color:var(--accent);font-weight:600;display:inline-block;margin-top:.5rem}
+.side-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.side-box h3{font-size:1.02rem}
+.side-list{list-style:none;margin:0;padding:0}
+.side-list li{padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.side-list li:last-child{border-bottom:none}
+.side-list b{color:var(--brand-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.1rem 1.1rem;
+  transition:.2s;
+}
+.faq details[open]{border-color:#f0b6ca;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:600;padding:.85rem 0;font-size:.97rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 1rem;font-size:.92rem;color:var(--muted)}
+
+/* CTA band */
+.band{
+  background:linear-gradient(120deg,#171a24,#2b2036 55%,#7c1c3d);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff;margin-bottom:.5rem}
+.band p{color:#d6dae8;margin:0 0 1.2rem;font-size:.95rem}
+.band .btn-ghost{border-color:rgba(255,255,255,.5)}
+
+/* Footer */
+.site-footer{background:#12141d;color:#aab1c6;padding:3rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer p,.site-footer li{font-size:.87rem;line-height:1.9}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer a:hover{color:#ff9db8}
+.foot-logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;margin-bottom:.7rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#7c849c;
+}
+.copy-field{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.copy-field input{
+  flex:1;min-width:8rem;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  color:#d6dae8;border-radius:8px;padding:.4rem .7rem;font-size:.8rem;outline:none;
+}
+.copy-field button{
+  border:1px solid rgba(255,255,255,.28);background:transparent;color:#e6e9f4;
+  border-radius:8px;padding:.4rem .85rem;font-size:.8rem;
+}
+.copy-field button:hover{background:rgba(255,255,255,.14)}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#171a24;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 8px 20px rgba(224,45,94,.36);
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .works{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{max-width:420px}
+  .news-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow);margin-left:0;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .8rem}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  .works{grid-template-columns:1fr;gap:1.1rem}
+  .steps{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-date{border-right:none;border-bottom:1px solid var(--line);padding:0 0 .5rem;display:flex;gap:.5rem;align-items:baseline;text-align:left}
+  .foot-grid{grid-template-columns:1fr;gap:1.3rem}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .stat{display:flex;align-items:baseline;gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"中国第一模特摄影网",
+      "url":"https://www.model-photo-cn.example/",
+      "description":"专业时尚人像与模特摄影平台，汇集高清模特摄影作品、摄影师推荐、试镜资讯与拍摄教程。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.model-photo-cn.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"中国第一模特摄影网",
+      "url":"https://www.model-photo-cn.example/",
+      "description":"专注模特摄影内容策划、作品展示与行业服务的专业平台。",
+      "foundingDate":"2014",
+      "areaServed":"中国"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="nav-row">
+      <a class="logo" href="#top" aria-label="中国第一模特摄影网 首页">
+        <span class="logo-mark" aria-hidden="true">模</span>
+        <span>中国第一模特摄影网</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#works">模特作品</a></li>
+          <li><a href="#guide">棚拍外拍</a></li>
+          <li><a href="#process">拍摄流程</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿与试镜</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="sec-kicker">模特摄影 · 时尚人像 · 作品平台</span>
+          <h1 id="heroTitle">中国第一模特摄影网，让每一组<em>模特摄影</em>作品都成为品牌资产</h1>
+          <p class="lead">
+            这里汇集职业模特与商业摄影师的真实合作案例，覆盖时尚人像、棚拍布光、城市外拍、品牌 lookbook 与模特试镜资料。我们以策展的方式整理每一组图片，讲清楚光线、妆造、场景与镜头语言，帮助摄影师提升成片能力，也帮助品牌找到气质匹配的模特与拍摄团队。
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#works">浏览模特摄影作品</a>
+            <a class="btn btn-ghost" href="#join">提交试镜资料</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><b>12,600+</b><span>收录模特摄影作品</span></div>
+            <div class="stat"><b>380+</b><span>合作摄影师与造型师</span></div>
+            <div class="stat"><b>4,900+</b><span>模特试镜档案</span></div>
+          </div>
+        </div>
+        <figure class="hero-card">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=70" alt="模特摄影棚拍现场，职业模特在柔光箱照明下完成时尚人像姿势" loading="lazy" width="800" height="1000">
+          <figcaption>
+            <strong>本周主推拍摄企划：《逆光与缎面》</strong><br>
+            城市天台外拍 · 自然侧逆光 · 高定缎面造型
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">作品精选</span>
+        <h2 id="worksTitle">精选模特摄影作品与拍摄案例</h2>
+        <p>按题材筛选不同风格的模特摄影样本，每张作品都附有布光方式、妆造思路与后期处理要点，方便摄影师对照学习与二次创作。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="作品标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="棚拍" aria-pressed="false">棚拍</button>
+          <button class="chip" data-tag="外拍" aria-pressed="false">外拍</button>
+          <button class="chip" data-tag="时尚人像" aria-pressed="false">时尚人像</button>
+          <button class="chip" data-tag="商业代言" aria-pressed="false">商业代言</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索作品、摄影师或风格" aria-label="搜索模特摄影作品">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">共展示 6 组作品，点击标签可快速筛选。</p>
+
+      <div class="works" id="worksGrid">
+
+        <article class="work" data-tags="棚拍 时尚人像" data-keys="棚拍 高调 柔光 时尚人像 白底">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="时装模特棚拍作品，高调柔光下展示当季服装廓形" loading="lazy" width="800" height="600">
+            <span class="work-tag">棚拍</span>
+          </figure>
+          <div class="work-body">
+            <h3>高调柔光棚拍：服装廓形的秩序感</h3>
+            <p>两盏大柔光箱上下错位布光，配合银灰背景纸，突出面料质感与线条，适合服装品牌新品图录的模特摄影需求。</p>
+            <div class="work-meta"><i>摄影师：陈屿</i><i>模特：林知夏</i></div>
+            <div class="work-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♥</span> 喜欢 <b class="cnt" data-base="482">482</b></button>
+              <button class="act save" type="button"><span aria-hidden="true">★</span> <span class="save-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="外拍 时尚人像" data-keys="外拍 城市 天台 逆光 时尚人像">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1496440737103-cd596325d314?auto=format&fit=crop&w=800&q=70" alt="城市外拍模特摄影作品，逆光下模特侧身回望展现发型与肩线" loading="lazy" width="800" height="600">
+            <span class="work-tag">外拍</span>
+          </figure>
+          <div class="work-body">
+            <h3>城市天台逆光：让轮廓说话</h3>
+            <p>日落前四十分钟的黄金时段，用反光板补面部阴影，模特摄影中这种自然光比人工光更有呼吸感与故事性。</p>
+            <div class="work-meta"><i>摄影师：周予修</i><i>模特：许清越</i></div>
+            <div class="work-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♥</span> 喜欢 <b class="cnt" data-base="361">361</b></button>
+              <button class="act save" type="button"><span aria-hidden="true">★</span> <span class="save-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="商业代言 棚拍" data-keys="商业 代言 美妆 棚拍 特写">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=70" alt="美妆商业代言模特摄影特写，环形光下呈现干净底妆与皮肤质感" loading="lazy" width="800" height="600">
+            <span class="work-tag">商业代言</span>
+          </figure>
+          <div class="work-body">
+            <h3>美妆代言特写：皮肤质感是第一主角</h3>
+            <p>环形灯搭配条形柔光，控制高光面积，保留毛孔细节。商业模特摄影里，真实肤质比过度磨皮更有说服力。</p>
+            <div class="work-meta"><i>摄影师：何斯年</i><i>模特：江晚棠</i></div>
+            <div class="work-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♥</span> 喜欢 <b class="cnt" data-base="528">528</b></button>
+              <button class="act save" type="button"><span aria-hidden="true">★</span> <span class="save-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="外拍 商业代言" data-keys="外拍 街头 商业 代言 运动">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=800&q=70" alt="街头运动风模特摄影外拍，模特在斑马线上行进抓拍动感瞬间" loading="lazy" width="800" height="600">
+            <span class="work-tag">外拍</span>
+          </figure>
+          <div class="work-body">
+            <h3>街头动感抓拍：运动品牌的行走语言</h3>
+            <p>高速快门连拍配合跟焦，让模特摄影走出静态摆拍，脚步、衣摆与城市线条共同构成节奏感强的画面。</p>
+            <div class="work-meta"><i>摄影师：苏墨白</i><i>模特：程野</i></div>
+            <div class="work-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♥</span> 喜欢 <b class="cnt" data-base="274">274</b></button>
+              <button class="act save" type="button"><span aria-hidden="true">★</span> <span class="save-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="棚拍 时尚人像" data-keys="棚拍 暗调 硬光 时尚人像 杂志">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=70" alt="暗调时尚人像模特摄影作品，硬光勾勒面部立体结构与眼神" loading="lazy" width="800" height="600">
+            <span class="work-tag">时尚人像</span>
+          </figure>
+          <div class="work-body">
+            <h3>暗调硬光：杂志感的人像雕塑</h3>
+            <p>单灯加蜂巢束光，压暗环境，只留一束边缘光勾轮廓。这种高反差处理在时尚模特摄影中被反复验证有效。</p>
+            <div class="work-meta"><i>摄影师：陈屿</i><i>模特：叶澜</i></div>
+            <div class="work-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♥</span> 喜欢 <b class="cnt" data-base="446">446</b></button>
+              <button class="act save" type="button"><span aria-hidden="true">★</span> <span class="save-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="外拍 时尚人像" data-keys="外拍 海边 柔光 时尚人像 度假">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=800&q=70" alt="海边外拍模特摄影作品，海风扬起发丝与轻薄面料呈现自然氛围" loading="lazy" width="800" height="600">
+            <span class="work-tag">外拍</span>
+          </figure>
+          <div class="work-body">
+            <h3>海边柔光：度假系列的自然叙事</h3>
+            <p>利用薄云日的散射光拍摄，避免脸部阴影过重。海风带来的发丝与衣料动态，是模特摄影中最难得的免费道具。</p>
+            <div class="work-meta"><i>摄影师：周予修</i><i>模特：宋知意</i></div>
+            <div class="work-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♥</span> 喜欢 <b class="cnt" data-base="318">318</b></button>
+              <button class="act save" type="button"><span aria-hidden="true">★</span> <span class="save-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">拍摄指南</span>
+        <h2 id="guideTitle">棚拍与外拍：模特摄影的两条主线</h2>
+        <p>不同场景决定了模特摄影的工作方法。弄清可控光与不可控光的差别，才能稳定输出高质量的成片。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="摄影棚内模特摄影布光现场，灯架与柔光箱围绕模特搭建" loading="lazy" width="900" height="720">
+        <div class="prose">
+          <h3>棚拍：把一切变量握在手里</h3>
+          <p>
+            棚拍是模特摄影中最讲究可控性的场景。背景纸的颜色、灯位的距离、模特到背景的距离，每一个变量都会改变最终画面的质感。经验丰富的摄影师会先用小光圈试灯，确认主光与辅光的光比，再让模特进入状态。
+          </p>
+          <ul>
+            <li><b>主光</b>决定主体造型，通常放在模特与镜头轴线的 30 至 45 度之间。</li>
+            <li><b>辅光</b>控制阴影深浅，光比 1:2 偏柔和，1:4 更有戏剧张力。</li>
+            <li><b>轮廓光</b>用于分离主体与背景，在深色背景的模特摄影里尤其关键。</li>
+            <li><b>背景控制</b>根据服装色调选择无缝纸或纹理墙，避免与造型争抢视线。</li>
+          </ul>
+          <p>
+            棚拍的节奏可以慢下来，摄影师有时间与模特沟通情绪、调整手势与眼神方向。这也是商业客户更愿意把模特摄影放在棚内的原因——结果可预期，返工成本低。
+          </p>
+          <h3>外拍：与光线和天气合作</h3>
+          <p>
+            外拍模特摄影的魅力在于真实环境带来的氛围。清晨与傍晚的斜射光最适合侧逆光造型，正午则需要寻找建筑阴影或使用柔光屏。城市街道、旧厂区、海边与绿植空间，各有不同的叙事气质，摄影师需要在开拍前完成勘景与路线规划。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">合作流程</span>
+        <h2 id="processTitle">一次完整模特摄影合作要经过哪些环节</h2>
+        <p>从需求沟通到成片交付，规范流程能显著减少沟通损耗，让模特、摄影师与品牌三方在同一节奏上推进。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求与风格确认</h3>
+          <p>明确用途、投放渠道、画面比例与参考图，形成模特摄影的视觉方向，避免后期反复修改。</p>
+        </div>
+        <div class="step">
+          <h3>模特与团队匹配</h3>
+          <p>根据气质、身高、镜头表现力筛选模特，同时确定造型师、妆发与场地档期，确保团队风格统一。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄执行与现场校对</h3>
+          <p>按分镜推进，边拍边回看大图，核对服装细节与妆面，保证模特摄影的成片率与一致性。</p>
+        </div>
+        <div class="step">
+          <h3>选片、修图与交付</h3>
+          <p>统一色调与构图，完成商业级精修，按用途输出不同尺寸文件，并保留可追溯的原片备份。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">行业动态</span>
+        <h2 id="newsTitle">模特摄影行业资讯与拍摄企划</h2>
+        <p>关注时装周趋势、品牌拍摄节奏与摄影师新作，掌握模特摄影领域的一手动态。</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-list">
+
+          <article class="news-item">
+            <div class="news-date"><b>28</b><span>11月</span></div>
+            <div>
+              <h3>冬季服装图录拍摄提前启动，模特摄影需求上涨</h3>
+              <p>多家服装品牌将模特摄影档期前移，棚拍与雪景外拍的预约量明显增加。摄影师表示，冬季面料厚重，布光更需要强调层次，避免画面显得沉闷。</p>
+              <span class="news-more">阅读全文 →</span>
+            </div>
+          </article>
+
+          <article class="news-item">
+            <div class="news-date"><b>19</b><span>11月</span></div>
+            <div>
+              <h3>柔和自然光回归，时尚人像趋向真实质感</h3>
+              <p>近期时尚人像模特摄影中，过度磨皮的后期明显减少，观众更愿意看到毛孔、发丝与皮肤纹理。摄影师开始把更多精力放在前期光线上，而不是后期补救。</p>
+              <span class="news-more">阅读全文 →</span>
+            </div>
+          </article>
+
+          <article class="news-item">
+            <div class="news-date"><b>07</b><span>11月</span></div>
+            <div>
+              <h3>城市老工业区成为热门外拍地，模特摄影场景更加多元</h3>
+              <p>红砖墙、铁梯与旧窗框构成天然层次，吸引不少摄影师将其用于高级时装造型的模特摄影。拍摄前需确认场地许可与安全通行路线。</p>
+              <span class="news-more">阅读全文 →</span>
+            </div>
+          </article>
+
+          <article class="news-item">
+            <div class="news-date"><b>25</b><span>10月</span></div>
+            <div>
+              <h3>新一批职业模特试镜档案上线，覆盖多种风格定位</h3>
+              <p>试镜资料包含正面、侧面、全身与表情连拍，品牌方可在片场直接核对模特摄影中的实际表现，提高选角效率。</p>
+              <span class="news-more">阅读全文 →</span>
+            </div>
+          </article>
+
+        </div>
+        <aside class="side-box">
+          <h3>本周热门标签</h3>
+          <ul class="side-list">
+            <li><b>棚拍布光</b> · 3.2 万次浏览</li>
+            <li><b>模特试镜</b> · 2.6 万次浏览</li>
+            <li><b>城市外拍</b> · 2.1 万次浏览</li>
+            <li><b>妆造搭配</b> · 1.8 万次浏览</li>
+            <li><b>后期调色</b> · 1.5 万次浏览</li>
+            <li><b>品牌图录</b> · 1.2 万次浏览</li>
+          </ul>
+          <h3 style="margin-top:1.4rem">编辑提示</h3>
+          <p style="font-size:.9rem;color:var(--muted);margin:0">投稿时请附拍摄参数与设备信息，模特摄影作品更容易通过审核并获得首页推荐。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">常见问答</span>
+        <h2 id="faqTitle">关于模特摄影的常见问题</h2>
+        <p>整理摄影师、模特与品牌方最常提出的疑问，帮助新朋友快速了解平台的运作方式。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>作为一名模特，需要准备什么样的摄影资料？</summary>
+          <p>建议准备一组干净的棚拍模特摄影作品，包含正面、45 度侧面、全身与半身各一张，配合素色背景与自然妆容。如果有动态连拍或不同风格的时尚人像作品，可以一并附上，方便摄影师判断你的镜头表现力与风格适配度。</p>
+        </details>
+        <details>
+          <summary>摄影师投稿的作品会被用于哪些场景？</summary>
+          <p>投稿作品主要用于平台的作品展示与拍摄案例分享，图片会标注摄影师与模特信息。若涉及品牌商业用途，需另行确认授权范围。我们建议在上传前准备好模特肖像授权说明，避免后续纠纷。</p>
+        </details>
+        <details>
+          <summary>棚拍和外拍，我该先尝试哪一种？</summary>
+          <p>如果希望快速建立基础资料，建议从棚拍开始，因为光线稳定、可控性强，出片率高。有了一定经验后，再尝试外拍模特摄影，用真实环境培养对自然光的判断与现场应变能力，两者结合能形成更完整的作品集。</p>
+        </details>
+        <details>
+          <summary>商业代言类模特摄影对后期有什么要求？</summary>
+          <p>商业用途要求色彩还原准确、皮肤质感真实、产品细节清晰。后期应当统一色调并保留可编辑分层文件，避免过度锐化与磨皮。交付时按渠道输出不同尺寸与格式，便于品牌在电商、社交平台与印刷物料中使用。</p>
+        </details>
+        <details>
+          <summary>如何判断一位摄影师是否适合拍摄我的风格？</summary>
+          <p>先看他的模特摄影作品集里是否有与你气质接近的样本，再关注他处理光线的习惯：偏好柔光还是硬光，色彩偏真实还是偏情绪。拍摄前可以沟通参考图与分镜，确认双方对成片的预期一致，再安排档期。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join / CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="joinTitle">加入中国第一模特摄影网，让优秀作品被更多人看到</h2>
+          <p>
+            无论你是职业模特、商业摄影师还是造型团队，都可以在这里建立自己的作品档案。我们定期策划主题拍摄企划，组织棚拍与外拍交流活动，并为品牌方提供选角与拍摄对接服务。提交资料后，编辑团队会在三个工作日内完成初审。
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#works">查看作品案例</a>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享本页给同行</button>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=70" alt="模特摄影试镜现场，模特面对镜头进行表情连拍测试" loading="lazy" width="700" height="880" style="border-radius:16px;aspect-ratio:4/5;object-fit:cover">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="logo-mark" aria-hidden="true">模</span>中国第一模特摄影网</div>
+        <p>专注时尚人像与模特摄影内容的专业平台，提供高清作品展示、摄影师推荐、试镜资讯与拍摄技巧分享，服务摄影师、模特与品牌方。</p>
+        <div class="copy-field">
+          <input type="text" id="pageLink" value="https://www.model-photo-cn.example/" readonly aria-label="本站网址">
+          <button type="button" id="copyBtn">复制链接</button>
+        </div>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#works">模特摄影作品</a></li>
+          <li><a href="#guide">棚拍与外拍指南</a></li>
+          <li><a href="#process">合作拍摄流程</a></li>
+          <li><a href="#news">行业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿与试镜</a></li>
+          <li><a href="#works">作品筛选</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li>模特摄影内容策划</li>
+          <li>摄影师与造型团队合作</li>
+          <li>品牌选角对接服务</li>
+          <li>版权与肖像授权说明</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中国第一模特摄影网 · 时尚人像摄影内容平台</span>
+      <span>平台内容仅供学习交流，商业使用请咨询授权</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var hint = document.getElementById('filterHint');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = document.getElementById('searchInput').value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var keys = (card.getAttribute('data-keys') || '') + ' ' + card.textContent;
+      var tagOk = currentTag === '全部' || tags.indexOf(currentTag) !== -1;
+      var qOk = q === '' || keys.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var old = document.getElementById('emptyNote');
+    if(shown === 0){
+      if(!old){
+        var note = document.createElement('p');
+        note.id = 'emptyNote';
+        note.className = 'empty';
+        note.textContent = '没有找到匹配的模特摄影作品，换个关键词或标签试试。';
+        document.getElementById('worksGrid').appendChild(note);
+      }
+    } else if(old){
+      old.remove();
+    }
+    hint.textContent = '共展示 ' + shown + ' 组作品' + (q ? '，关键词：“' + q + '”' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var q = document.getElementById('searchInput').value.trim();
+    showToast(q ? '已按“' + q + '”筛选作品' : '已显示全部作品');
+  });
+  document.getElementById('searchInput').addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var cntEl = likeBtn.querySelector('.cnt');
+
+    likeBtn.addEventListener('click', function(){
+      var base = parseInt(cntEl.getAttribute('data-base'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      cntEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已喜欢这组模特摄影作品' : '已取消喜欢');
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.querySelector('.save-txt').textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏，稍后可在作品集中查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var link = document.getElementById('pageLink').value;
+    var done = function(){ showToast('链接已复制到剪贴板'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done, fallback);
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var input = document.getElementById('pageLink');
+      input.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      done();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示，可复制链接发送给摄影同行');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = ['works','guide','process','news','faq','join'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var links = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
