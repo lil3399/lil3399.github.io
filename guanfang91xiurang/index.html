@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>官方91秀_91秀官方平台入口_91秀品牌介绍</title>
+<meta name="description" content="官方91秀是面向内容创作者与品牌伙伴的官方平台，提供91秀入驻指南、创作者扶持计划、作品展示与运营工具，助力持续成长。">
+<meta name="keywords" content="官方91秀,91秀,内容创作平台">
+<link rel="canonical" href="https://www.official91show.example/">
+<meta property="og:title" content="官方91秀_91秀官方平台入口_91秀品牌介绍">
+<meta property="og:description" content="官方91秀官方平台，汇聚创作者、品牌与运营工具，提供清晰的入驻流程与成长体系。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3a4df0;
+  --brand-deep:#2430a8;
+  --accent:#f2554a;
+  --mint:#17b28b;
+  --ink:#1b2033;
+  --ink-soft:#4d5670;
+  --line:#e3e7f3;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(36,48,168,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--mint));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.4rem .7rem;color:var(--ink);
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eef1ff;color:var(--brand-deep)}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 15% -10%,#dfe5ff 0%,transparent 60%),
+             radial-gradient(900px 450px at 95% 10%,#d7f6ee 0%,transparent 55%),
+             linear-gradient(180deg,#ffffff,#f6f8fd);
+  padding:3.5rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#eef1ff;color:var(--brand-deep);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+}
+h1{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.25;margin:1rem 0 .8rem;letter-spacing:.5px}
+h1 span{color:var(--brand)}
+.hero p.lead{color:var(--ink-soft);font-size:1.05rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(58,77,240,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-media img{width:100%;aspect-ratio:16/11;object-fit:cover}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat b{display:block;font-size:1.55rem;color:var(--brand-deep);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:720px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.45rem,2.4vw,2rem);margin:.5rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-soft);margin:0}
+.tagline{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px}
+
+/* feature cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d2ff}
+.card h3{margin:.2rem 0 .55rem;font-size:1.12rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:#eef1ff;color:var(--brand);font-weight:800;margin-bottom:.9rem;
+}
+.card:nth-child(3n+2) .icon{background:#e6f8f2;color:var(--mint)}
+.card:nth-child(3n+3) .icon{background:#ffeeed;color:var(--accent)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.9rem;color:var(--ink-soft);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.works{display:grid;gap:1.3rem;grid-template-columns:repeat(3,1fr)}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.work-body h3{margin:0;font-size:1.05rem}
+.work-body p{margin:0;color:var(--ink-soft);font-size:.9rem;flex:1}
+.work-meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.82rem;color:var(--ink-soft)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  color:var(--ink-soft);font-size:.82rem;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.is-liked{background:#ffeeed;border-color:var(--accent);color:var(--accent);font-weight:700}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.9rem;
+}
+.step h3{margin:0 0 .5rem;font-size:1.05rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .35rem;font-size:1.05rem}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:700}
+.timeline p{margin:.35rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* faq */
+.faq-list{display:grid;gap:.9rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:700;color:var(--ink);font-size:.98rem;
+}
+.faq-q .plus{color:var(--brand);font-size:1.25rem;line-height:1;transition:transform .2s}
+.faq-item.is-open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.15rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.is-open .faq-a{display:block}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,#5b6cff);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;display:grid;
+  grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{margin:.2rem 0 .7rem;font-size:clamp(1.4rem,2.4vw,1.95rem)}
+.cta-band p{margin:0;color:#dfe3ff;font-size:.96rem}
+.cta-band .btn{background:#fff;color:var(--brand-deep)}
+.cta-band .btn:hover{background:#eef1ff}
+
+/* footer */
+.site-footer{background:#151a2e;color:#b9c0da;padding:3rem 0 1.6rem;margin-top:3.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{font-size:.9rem;color:#b9c0da;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.82rem;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1b2033;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+}
+.toast.is-visible{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);
+  display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.back-top.is-visible{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3,.works{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr;text-align:left}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;
+  }
+  .main-nav.is-open{display:block}
+  .main-nav ul{flex-direction:column}
+  .main-nav a{padding:.7rem .6rem;border-bottom:1px solid var(--line);border-radius:0}
+  .hero{padding:2.4rem 0}
+  section{padding:2.6rem 0}
+  .grid-3,.grid-2,.works{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:2rem 1.3rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"官方91秀",
+  "alternateName":"91秀",
+  "url":"https://www.official91show.example/",
+  "description":"官方91秀是面向内容创作者与品牌伙伴的官方平台，提供入驻指南、创作者扶持计划、作品展示与运营工具。",
+  "foundingDate":"2021-06-18",
+  "sameAs":[
+    "https://www.official91show.example/about",
+    "https://www.official91show.example/creator"
+  ],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"品牌合作",
+    "email":"hello@official91show.example",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">91</span>
+      <span>官方91秀</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台概览</a></li>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#works">优选作品</a></li>
+        <li><a href="#join">入驻流程</a></li>
+        <li><a href="#news">官方动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">官方认证 · 创作者成长社区</span>
+          <h1 id="hero-title">官方<span>91秀</span>，让每一份内容被认真看见</h1>
+          <p class="lead">官方91秀是面向内容创作者与品牌伙伴的官方平台，提供清晰的入驻通道、稳定的创作工具与透明的成长数据，帮助创作者把灵感变成长期价值。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#join">查看入驻流程</a>
+            <a class="btn btn-ghost" href="#works">浏览优选作品</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>12.6万</b><span>已入驻创作者</span></div>
+            <div class="stat"><b>48万+</b><span>累计发布作品</span></div>
+            <div class="stat"><b>96.4%</b><span>创作者次年留存</span></div>
+            <div class="stat"><b>24小时</b><span>官方审核反馈</span></div>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="https://picsum.photos/seed/91showhero/1200/820" alt="官方91秀创作者在工作室进行内容拍摄与后期剪辑的场景" loading="eager" width="1200" height="820">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">平台概览</span>
+        <h2 id="about-title">官方91秀是什么</h2>
+        <p>官方91秀围绕“内容、工具、社群”三条主线搭建，把创作流程中的拍摄、剪辑、发布、数据复盘与商业对接放在同一套体系内，让新人也有一条可参照的成长路径。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="icon">内</div>
+          <h3>内容导向的分发机制</h3>
+          <p>91秀以作品完成度、观看时长与互动质量为分发依据，不依赖单一粉丝数量。新人优质作品同样能进入推荐池，获得稳定的初始曝光，减少对短期流量的焦虑。</p>
+        </article>
+        <article class="card">
+          <div class="icon">工</div>
+          <h3>一体化的创作工具</h3>
+          <p>平台提供素材库、封面模板、字幕样式与剪辑草稿云同步功能。创作者可以在同一账号下完成从灵感到成片的全部环节，并保留每一次修改的历史版本。</p>
+        </article>
+        <article class="card">
+          <div class="icon">社</div>
+          <h3>长期陪伴的创作者社群</h3>
+          <p>官方91秀按领域组建了摄影、美食、亲子、手工、城市探店等社团，定期举办线上复盘会和线下拍摄日，让经验交流发生在具体作品之上，而不是泛泛的建议。</p>
+        </article>
+        <article class="card">
+          <div class="icon">信</div>
+          <h3>透明可信的成长数据</h3>
+          <p>数据面板展示曝光来源、完播曲线与观众停留分布。所有指标的定义与计算方式均在帮助中心公开，创作者可以据此判断作品问题出在前三秒还是中段节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">核心能力</span>
+        <h2 id="features-title">选择官方91秀的四个理由</h2>
+        <p>从第一支作品到稳定更新，官方91秀在工具、扶持、对接与安全四个层面提供支撑，让创作这件事更容易持续下去。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>新人扶持计划</h3>
+          <p>完成实名认证后即可申请新人扶持，前十条作品享有额外曝光加注与一对一选题建议，帮助账号跨越最初的冷启动阶段。</p>
+        </article>
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>选题与热点看板</h3>
+          <p>看板按领域呈现近期上升话题、观众搜索词与发布时间建议，创作者可据此安排拍摄计划，避免凭感觉选题带来的无效投入。</p>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>品牌合作对接</h3>
+          <p>官方91秀提供需求匹配、报价参考与合同模板，品牌方与创作者在平台内完成沟通与结算，减少线下反复确认的时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="icon">04</div>
+          <h3>版权登记与维权</h3>
+          <p>发布时自动生成内容指纹并留存发布时间戳，出现搬运与二创纠纷时可直接调取记录，配合原创声明保护创作者权益。</p>
+        </article>
+        <article class="card">
+          <div class="icon">05</div>
+          <h3>课程与训练营</h3>
+          <p>训练营以作业制推进，讲师逐条点评提交的脚本与成片；课程结束后仍可在社群内继续获得答疑支持，学习不止于结课当天。</p>
+        </article>
+        <article class="card">
+          <div class="icon">06</div>
+          <h3>多端同步与后台</h3>
+          <p>网页端、手机端与平板端保持草稿同步，支持定时发布与团队协作，多人编辑时自动记录操作人，适配小型工作室的日常协作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">优选作品</span>
+        <h2 id="works-title">官方91秀本期推荐</h2>
+        <p>以下作品均来自官方91秀认证创作者，涵盖生活记录、手艺传承与城市探索等方向，可按领域筛选查看。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="life">生活记录</button>
+        <button class="chip" data-filter="craft">手艺传承</button>
+        <button class="chip" data-filter="city">城市探索</button>
+        <button class="chip" data-filter="food">饮食风物</button>
+      </div>
+      <div class="works" id="worksGrid">
+        <article class="work" data-cat="life">
+          <img src="https://picsum.photos/seed/91showw1/800/520" alt="清晨阳台上手工冲泡咖啡的生活记录作品封面" loading="lazy" width="800" height="520">
+          <div class="work-body">
+            <h3>七点钟的阳台</h3>
+            <p>用三分钟记录一次手冲咖啡的过程，画面干净，讲解克制，适合作为生活类账号的开场参考。</p>
+            <div class="work-meta">
+              <span>生活记录 · 陈予安</span>
+              <button class="like-btn" data-likes="286">♡ 286</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="craft">
+          <img src="https://picsum.photos/seed/91showw2/800/520" alt="老匠人在木工坊打磨木器的手艺传承作品封面" loading="lazy" width="800" height="520">
+          <div class="work-body">
+            <h3>一块木头的三十天</h3>
+            <p>跟随木作师傅完成一次榫卯结构的器物制作，把容易被忽略的工序讲清楚。</p>
+            <div class="work-meta">
+              <span>手艺传承 · 林时雨</span>
+              <button class="like-btn" data-likes="412">♡ 412</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="city">
+          <img src="https://picsum.photos/seed/91showw3/800/520" alt="傍晚时分沿着老城区街巷行走的城市探索作品封面" loading="lazy" width="800" height="520">
+          <div class="work-body">
+            <h3>沿河走一趟</h3>
+            <p>以步行为线索串起六家旧书店与两座桥，路线清晰，镜头节奏稳定。</p>
+            <div class="work-meta">
+              <span>城市探索 · 苏见川</span>
+              <button class="like-btn" data-likes="198">♡ 198</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="food">
+          <img src="https://picsum.photos/seed/91showw4/800/520" alt="菜市场里挑选当季食材的饮食风物作品封面" loading="lazy" width="800" height="520">
+          <div class="work-body">
+            <h3>菜场里的四季</h3>
+            <p>跟着摊主学习辨认当季蔬菜，把食材背后的地域差异讲得生动具体。</p>
+            <div class="work-meta">
+              <span>饮食风物 · 何知微</span>
+              <button class="like-btn" data-likes="357">♡ 357</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="life">
+          <img src="https://picsum.photos/seed/91showw5/800/520" alt="傍晚室内整理书桌的日常收纳生活记录作品封面" loading="lazy" width="800" height="520">
+          <div class="work-body">
+            <h3>桌面整理实验</h3>
+            <p>用前后对比的方式展示一次书桌改造，成本控制在两百元以内。</p>
+            <div class="work-meta">
+              <span>生活记录 · 周迟</span>
+              <button class="like-btn" data-likes="241">♡ 241</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="craft">
+          <img src="https://picsum.photos/seed/91showw6/800/520" alt="陶艺工作室中拉坯成型的传统手艺作品封面" loading="lazy" width="800" height="520">
+          <div class="work-body">
+            <h3>窑火之前</h3>
+            <p>记录拉坯、修坯到入窑的完整流程，并解释了三种常见开片现象。</p>
+            <div class="work-meta">
+              <span>手艺传承 · 顾南舟</span>
+              <button class="like-btn" data-likes="329">♡ 329</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">入驻流程</span>
+        <h2 id="join-title">四步加入官方91秀</h2>
+        <p>整个流程均可在线完成，审核结果通过站内消息与邮件同时通知，无需额外材料邮寄。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>注册并实名认证</h3>
+          <p>填写基本信息并完成身份核验，用于后续结算与原创保护登记。</p>
+        </article>
+        <article class="step">
+          <h3>完善领域资料</h3>
+          <p>选择主攻领域、更新频率与作品方向，系统据此推荐对应社群与课程。</p>
+        </article>
+        <article class="step">
+          <h3>提交前三支作品</h3>
+          <p>上传代表作品进入新人推荐池，平台在24小时内给出审核与优化建议。</p>
+        </article>
+        <article class="step">
+          <h3>开通创作者权益</h3>
+          <p>审核通过后解锁数据面板、商业对接与合作报价工具等完整功能。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">官方动态</span>
+        <h2 id="news-title">近期平台更新与活动</h2>
+        <p>这里汇总官方91秀近期的功能更新、线下活动与扶持计划进展，帮助创作者及时了解变化。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-18">2026年12月18日</time>
+          <h3>「冬日影像季」创作征集开启</h3>
+          <p>面向全部认证创作者开放，投稿方向覆盖城市冬景、家常菜与节日手作。入选作品将获得首页推荐位与专项制作补贴。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-29">2026年11月29日</time>
+          <h3>数据面板新增完播曲线对比</h3>
+          <p>现在可以在同一视图内对比近三次发布的完播表现，并标注观众流失集中的时间点，方便定位剪辑节奏问题。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-15">2026年10月15日</time>
+          <h3>线下拍摄日落地六座城市</h3>
+          <p>官方91秀联合本地工作室开放器材借用与场地预约，创作者可携带脚本到场试拍，现场配备摄影与收音指导。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-06">2026年9月6日</time>
+          <h3>品牌合作撮合平台上线试运行</h3>
+          <p>品牌方可发布明确的需求单，创作者按领域接收邀约，报价、档期与交付标准均在平台内留痕，减少沟通反复。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">常见问题</span>
+        <h2 id="faq-title">关于官方91秀的问答</h2>
+        <p>整理创作者最常咨询的问题，如仍有疑问可联系官方客服获取帮助。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">入驻官方91秀需要缴纳费用吗？<span class="plus">+</span></button>
+          <div class="faq-a">注册、实名认证与基础创作工具均不收取费用。部分线下训练营与专项课程按场次公示价格，可自愿选择是否参加。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">审核一般需要多长时间？<span class="plus">+</span></button>
+          <div class="faq-a">在资料完整的前提下，普通审核通常在24小时内完成；遇到节假日或投稿高峰会延长至48小时，结果会通过站内消息与邮件同步通知。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新人扶持计划如何申请？<span class="plus">+</span></button>
+          <div class="faq-a">完成实名认证并发布首条作品后，可在创作者中心找到“新人扶持”入口提交申请，审核通过后系统会自动为前十条作品配置额外曝光额度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品被搬运应该怎么处理？<span class="plus">+</span></button>
+          <div class="faq-a">平台在发布时会自动留存内容指纹与时间戳。如发现被搬运，可在作品详情页点击“原创维权”提交链接，官方将在三个工作日内给出处理结果。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">支持团队账号协作吗？<span class="plus">+</span></button>
+          <div class="faq-a">支持。认证创作者可邀请最多十名成员加入工作台，分别授予脚本、剪辑与发布权限，所有操作记录可追溯，便于小型工作室分工协作。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">把你的下一支作品，交给官方91秀</h2>
+          <p>现在注册并完成实名认证，即可进入新人推荐池，同时解锁数据面板与创作者社群。我们已准备好工具与同行者，只等你的第一个镜头。</p>
+        </div>
+        <div>
+          <a class="btn" href="#join">立即了解入驻</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>官方91秀</h3>
+        <p>官方91秀是面向内容创作者与品牌伙伴的官方平台，专注内容工具、成长扶持与商业对接，帮助创作者把热爱做成长期事业。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">平台概览</a></li>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#works">优选作品</a></li>
+          <li><a href="#join">入驻流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>创作者服务</h3>
+        <ul>
+          <li><a href="#news">平台动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#works">作品展示</a></li>
+          <li><a href="#join">扶持计划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:hello@official91show.example">hello@official91show.example</a></li>
+          <li>工作日 9:00 至 18:00</li>
+          <li>品牌合作与媒体咨询</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 官方91秀 · 保留所有权利</span>
+      <span>官方91秀创作者服务平台</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ☰';
+      }
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-visible'); }, 1900);
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('#worksGrid .work');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      works.forEach(function(w){
+        var show = (f === 'all' || w.getAttribute('data-cat') === f);
+        w.style.display = show ? 'flex' : 'none';
+        if(show) count++;
+      });
+      showToast('已筛选出 ' + count + ' 支相关作品');
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      var n = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-likes', n);
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      if(liked) showToast('已为「' + btn.closest('.work').querySelector('h3').textContent + '」点赞');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('is-visible'); }
+    else{ backTop.classList.remove('is-visible'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current);
+    });
+  }, { passive:true });
+})();
+</script>
+</body>
+</html>
